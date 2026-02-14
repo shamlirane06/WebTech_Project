@@ -1,0 +1,160 @@
+/* ===== COMMON RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+ 
+/* ===== BODY ===== */
+body {
+  background-color: #f4fff1;
+  color: #333;
+}
+ 
+/* ===== HEADER ===== */
+header {
+  background-color: #2e7d32;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+ 
+/* ===== NAVBAR ===== */
+nav {
+  background-color: #388e3c;
+  padding: 10px;
+  text-align: center;
+}
+ 
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+ 
+nav a:hover {
+  text-decoration: underline;
+}
+ 
+/* ===== SECTIONS ===== */
+.section {
+  padding: 40px;
+  text-align: center;
+}
+ 
+.section h2 {
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+ 
+/* ===== HERO (HOME PAGE) ===== */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #e8f5e9;
+  padding: 40px;
+}
+ 
+.hero img {
+  width: 350px;
+  border-radius: 10px;
+}
+ 
+.hero-text {
+  max-width: 500px;
+  font-size: 18px;
+}
+ 
+/* ===== PRODUCTS ===== */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+ 
+.card {
+  background-color: white;
+  width: 220px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+ 
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+ 
+.card h3 {
+  margin-top: 10px;
+  color: #388e3c;
+}
+ 
+/* ===== ABOUT PAGE ===== */
+.about-img {
+  width: 300px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+ 
+/* ===== CONTACT FORM (INSIDE ABOUT PAGE) ===== */
+form {
+  max-width: 400px;
+  margin: auto;
+  text-align: left;
+}
+ 
+form label {
+  font-weight: bold;
+}
+ 
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+ 
+form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+ 
+form button:hover {
+  background-color: #1b5e20;
+}
+ 
+/* ===== FOOTER ===== */
+footer {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 30px;
+}
+
+.about-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+  border: 4px solid #4CAF50;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
